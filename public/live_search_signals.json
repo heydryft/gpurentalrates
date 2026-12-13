@@ -1,7 +1,7 @@
 {
   "site": "GPURentalRates.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-13 04:24 UTC",
+  "updated_at_utc": "2026-12-13 21:31 UTC",
   "iso_week": "2026-W50",
   "gsc_auth_mode": "unconfigured",
   "adaptive_gate": {
@@ -16,8 +16,8 @@
     "days_since_last_promotion": 3
   },
   "dynamic_seeds_count": 26,
-  "total_signals_collected": 185,
-  "commercial_signals_count": 157,
+  "total_signals_collected": 186,
+  "commercial_signals_count": 158,
   "candidate_pool_total": 30,
   "candidate_pool_ready": 22,
   "ranked_ready_candidates": [
@@ -152,6 +152,12 @@
   "newly_promoted_this_run": [],
   "top_live_queries": [
     {
+      "query": "gpu rental prices",
+      "score": 1252,
+      "source": "google_us_autocomplete",
+      "seed": "gpu rental"
+    },
+    {
       "query": "cloud gpu rental",
       "score": 1252,
       "source": "google_us_autocomplete",
@@ -188,7 +194,7 @@
       "seed": "h100 vs a100"
     },
     {
-      "query": "gpu rental prices",
+      "query": "gpu rental price tracker",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "gpu rental"
@@ -278,10 +284,10 @@
       "seed": "h200 rental"
     },
     {
-      "query": "gpu rental price tracker",
+      "query": "h100 vs h200 vs b200 vs b300",
       "score": 1000,
       "source": "google_us_autocomplete",
-      "seed": "gpu rental"
+      "seed": "h100 vs h200"
     },
     {
       "query": "a100 rental price over time",
@@ -291,15 +297,21 @@
     },
     {
       "query": "rtx 6000 ada vs rtx 5090",
-      "score": 900,
+      "score": 950,
       "source": "google_us_autocomplete",
       "seed": "rtx 6000 ada"
     },
     {
-      "query": "h100 vs h200 vs b200 vs b300",
+      "query": "h100 rental price index",
       "score": 850,
       "source": "google_us_autocomplete",
-      "seed": "h100 vs h200"
+      "seed": "h100 rental"
+    },
+    {
+      "query": "h100 rental index",
+      "score": 800,
+      "source": "google_us_autocomplete",
+      "seed": "h100 rental"
     },
     {
       "query": "h200 rental price chart",
@@ -314,22 +326,10 @@
       "seed": "h200 vs b200"
     },
     {
-      "query": "h100 rental price index",
-      "score": 751,
-      "source": "google_us_autocomplete",
-      "seed": "h100 rental"
-    },
-    {
       "query": "h200 vs b200 cost",
       "score": 751,
       "source": "google_us_autocomplete",
       "seed": "h200 vs b200"
-    },
-    {
-      "query": "gpu rental rates chart",
-      "score": 750,
-      "source": "google_us_autocomplete",
-      "seed": "gpu rental"
     }
   ]
 }
