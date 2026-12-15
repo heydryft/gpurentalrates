@@ -19,12 +19,6 @@
   },
   "observed_gsc_queries": [
     {
-      "query": "gpu rental prices",
-      "score": 1252,
-      "source": "google_us_autocomplete",
-      "seed": "gpu rental"
-    },
-    {
       "query": "cloud gpu rental",
       "score": 1252,
       "source": "google_us_autocomplete",
@@ -61,7 +55,7 @@
       "seed": "h100 vs a100"
     },
     {
-      "query": "gpu rental price tracker",
+      "query": "gpu rental prices",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "gpu rental"
@@ -151,10 +145,10 @@
       "seed": "h200 rental"
     },
     {
-      "query": "h100 vs h200 vs b200 vs b300",
+      "query": "gpu rental price tracker",
       "score": 1000,
       "source": "google_us_autocomplete",
-      "seed": "h100 vs h200"
+      "seed": "gpu rental"
     },
     {
       "query": "a100 rental price over time",
@@ -164,9 +158,15 @@
     },
     {
       "query": "rtx 6000 ada vs rtx 5090",
-      "score": 950,
+      "score": 900,
       "source": "google_us_autocomplete",
       "seed": "rtx 6000 ada"
+    },
+    {
+      "query": "h100 vs h200 vs b200 vs b300",
+      "score": 850,
+      "source": "google_us_autocomplete",
+      "seed": "h100 vs h200"
     }
   ],
   "pages": [
