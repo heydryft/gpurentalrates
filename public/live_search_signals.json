@@ -1,33 +1,26 @@
 {
   "site": "GPURentalRates.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-16 08:32 UTC",
+  "updated_at_utc": "2026-12-16 21:03 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "adaptive_gate": {
-    "gate_state": "CAUTIOUS_1_PER_WEEK",
+    "gate_state": "HOLD_CONSOLIDATE",
     "sensor_mode": "baseline_pacer",
     "indexed_count": 4,
-    "sitemap_urls_checked": 11,
-    "indexed_ratio": 0.364,
-    "weekly_cap": 1,
-    "added_this_week": 0,
-    "allowed_this_run": 1,
-    "days_since_last_promotion": 6
+    "sitemap_urls_checked": 12,
+    "indexed_ratio": 0.333,
+    "weekly_cap": 0,
+    "added_this_week": 1,
+    "allowed_this_run": 0,
+    "days_since_last_promotion": 0
   },
   "dynamic_seeds_count": 26,
   "total_signals_collected": 186,
   "commercial_signals_count": 158,
   "candidate_pool_total": 30,
-  "candidate_pool_ready": 22,
+  "candidate_pool_ready": 21,
   "ranked_ready_candidates": [
-    {
-      "slug": "h100-vs-a100-rental-rates",
-      "live_offers": 74,
-      "rank_score": 1401,
-      "trigger_query": "h100 vs a100 gpu",
-      "trigger_source": "google_us_autocomplete"
-    },
     {
       "slug": "h200-vs-b200-rental-rates",
       "live_offers": 20,
@@ -146,27 +139,18 @@
       "rank_score": 0,
       "trigger_query": null,
       "trigger_source": null
+    },
+    {
+      "slug": "scaleway-gpu-pricing",
+      "live_offers": 6,
+      "rank_score": 0,
+      "trigger_query": null,
+      "trigger_source": null
     }
   ],
   "active_subpages_count": 11,
-  "newly_promoted_this_run": [
-    {
-      "slug": "h100-vs-a100-rental-rates",
-      "iso_week": "2026-W51",
-      "promoted_at_utc": "2026-12-16 08:32 UTC",
-      "trigger_query": "h100 vs a100 gpu",
-      "trigger_score": 1251,
-      "trigger_source": "google_us_autocomplete",
-      "live_offers_verified": 74
-    }
-  ],
+  "newly_promoted_this_run": [],
   "top_live_queries": [
-    {
-      "query": "cloud gpu rental",
-      "score": 1252,
-      "source": "google_us_autocomplete",
-      "seed": "cloud gpu"
-    },
     {
       "query": "h100 vs h200 price",
       "score": 1252,
@@ -178,12 +162,6 @@
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "gpu rental"
-    },
-    {
-      "query": "cloud gpu pricing",
-      "score": 1251,
-      "source": "google_us_autocomplete",
-      "seed": "cloud gpu"
     },
     {
       "query": "h100 vs h200 vs b200",
@@ -204,7 +182,7 @@
       "seed": "gpu rental"
     },
     {
-      "query": "cloud gpu providers",
+      "query": "cloud gpu rental",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "cloud gpu"
@@ -274,6 +252,18 @@
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "h100 vs a100"
+    },
+    {
+      "query": "cloud gpu pricing",
+      "score": 1201,
+      "source": "google_us_autocomplete",
+      "seed": "cloud gpu"
+    },
+    {
+      "query": "cloud gpu providers",
+      "score": 1200,
+      "source": "google_us_autocomplete",
+      "seed": "cloud gpu"
     },
     {
       "query": "rtx 6000 ada price",
