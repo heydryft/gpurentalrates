@@ -1,19 +1,19 @@
 {
   "site": "GPURentalRates.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-15 13:54 UTC",
+  "updated_at_utc": "2026-12-16 08:32 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "adaptive_gate": {
-    "gate_state": "HOLD_CONSOLIDATE",
+    "gate_state": "CAUTIOUS_1_PER_WEEK",
     "sensor_mode": "baseline_pacer",
-    "indexed_count": 3,
+    "indexed_count": 4,
     "sitemap_urls_checked": 11,
-    "indexed_ratio": 0.273,
-    "weekly_cap": 0,
+    "indexed_ratio": 0.364,
+    "weekly_cap": 1,
     "added_this_week": 0,
-    "allowed_this_run": 0,
-    "days_since_last_promotion": 5
+    "allowed_this_run": 1,
+    "days_since_last_promotion": 6
   },
   "dynamic_seeds_count": 26,
   "total_signals_collected": 186,
@@ -148,8 +148,18 @@
       "trigger_source": null
     }
   ],
-  "active_subpages_count": 10,
-  "newly_promoted_this_run": [],
+  "active_subpages_count": 11,
+  "newly_promoted_this_run": [
+    {
+      "slug": "h100-vs-a100-rental-rates",
+      "iso_week": "2026-W51",
+      "promoted_at_utc": "2026-12-16 08:32 UTC",
+      "trigger_query": "h100 vs a100 gpu",
+      "trigger_score": 1251,
+      "trigger_source": "google_us_autocomplete",
+      "live_offers_verified": 74
+    }
+  ],
   "top_live_queries": [
     {
       "query": "cloud gpu rental",

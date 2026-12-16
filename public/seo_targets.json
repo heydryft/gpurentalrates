@@ -293,6 +293,20 @@
       "default_hours": 72,
       "ref_label": "AWS p5 vs p5en 8x Hopper List Benchmark",
       "interconnect_faq": "Compare H100 (80 GB HBM3, 3.35 TB/s) vs H200 (141 GB HBM3e, 4.8 TB/s): H100 wins on raw $/hr floor for compute-bound training, whereas H200 cuts $/token by 25%\u201340% on memory-bandwidth-bound 70B+ long-context vLLM serving."
+    },
+    {
+      "slug": "h100-vs-a100-rental-rates",
+      "gpu_keys": [
+        "H100",
+        "A100_80G",
+        "A100"
+      ],
+      "target_query": "NVIDIA H100 vs A100 Cloud GPU Rental Rates & Cost Comparison",
+      "short_label": "H100 80GB vs A100 80GB/40GB",
+      "default_gpu_count": 8,
+      "default_hours": 72,
+      "ref_label": "AWS p5.48xlarge vs p4de.24xlarge List",
+      "interconnect_faq": "H100 SXM5 delivers ~2.5x\u20133x faster FP8/BF16 Transformer throughput than A100 80GB SXM4 at less than 1.5x the NeoCloud hourly rental rate, making H100 cheaper per trained token while A100 remains ideal for steady VRAM-bound 7B\u201334B services."
     }
   ],
   "auto_promotions": [
@@ -331,6 +345,15 @@
       "trigger_score": 1252,
       "trigger_source": "google_us_autocomplete",
       "live_offers_verified": 40
+    },
+    {
+      "slug": "h100-vs-a100-rental-rates",
+      "iso_week": "2026-W51",
+      "promoted_at_utc": "2026-12-16 08:32 UTC",
+      "trigger_query": "h100 vs a100 gpu",
+      "trigger_score": 1251,
+      "trigger_source": "google_us_autocomplete",
+      "live_offers_verified": 74
     }
   ],
   "queries_by_slug": {
@@ -407,6 +430,14 @@
       "h100 vs a100 gpu",
       "h100 rental price",
       "h200 rental price",
+      "h100 vs h200 gpu"
+    ],
+    "h100-vs-a100-rental-rates": [
+      "h100 vs h200 price",
+      "h100 vs h200 vs b200",
+      "h100 vs a100 gpu",
+      "h100 rental price",
+      "a100 rental price",
       "h100 vs h200 gpu"
     ]
   }
