@@ -20,9 +20,21 @@
   "observed_gsc_queries": [
     {
       "query": "gpu rental rates",
+      "score": 1252,
+      "source": "google_us_autocomplete",
+      "seed": "gpu rental"
+    },
+    {
+      "query": "gpu rental prices",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "gpu rental"
+    },
+    {
+      "query": "h100 rental price",
+      "score": 1251,
+      "source": "google_us_autocomplete",
+      "seed": "h100 rental"
     },
     {
       "query": "h200 vs b200 vs b300",
@@ -37,7 +49,7 @@
       "seed": "h100 vs a100"
     },
     {
-      "query": "gpu rental prices",
+      "query": "gpu rental rates chart",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "gpu rental"
@@ -49,7 +61,7 @@
       "seed": "cloud gpu"
     },
     {
-      "query": "h100 rental price",
+      "query": "h100 rental price chart",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "h100 rental"
@@ -155,18 +167,6 @@
       "score": 1000,
       "source": "google_us_autocomplete",
       "seed": "gpu rental"
-    },
-    {
-      "query": "h200 rental price index",
-      "score": 1000,
-      "source": "google_us_autocomplete",
-      "seed": "h200 rental"
-    },
-    {
-      "query": "rtx 5090 cloud gpu",
-      "score": 1000,
-      "source": "google_us_autocomplete",
-      "seed": "rtx 5090 cloud"
     }
   ],
   "pages": [
@@ -307,6 +307,19 @@
       "default_hours": 72,
       "ref_label": "AWS p5.48xlarge vs p4de.24xlarge List",
       "interconnect_faq": "H100 SXM5 delivers ~2.5x\u20133x faster FP8/BF16 Transformer throughput than A100 80GB SXM4 at less than 1.5x the NeoCloud hourly rental rate, making H100 cheaper per trained token while A100 remains ideal for steady VRAM-bound 7B\u201334B services."
+    },
+    {
+      "slug": "h200-vs-b200-rental-rates",
+      "gpu_keys": [
+        "H200",
+        "B200"
+      ],
+      "target_query": "NVIDIA H200 vs B200 Blackwell Cloud Rental Rates Comparison",
+      "short_label": "H200 141GB vs B200 192GB",
+      "default_gpu_count": 8,
+      "default_hours": 168,
+      "ref_label": "Hyperscaler Hopper vs Blackwell 8x Node List",
+      "interconnect_faq": "Compare H200 SXM5 (141 GB, 4.8 TB/s, 900 GB/s NVLink 4) against B200 SXM6 (192 GB, 8.0 TB/s, 1.8 TB/s NVLink 5, native FP4): choose H200 for broad availability and lower hourly node spend, or B200 for frontier MoE training and FP4 reasoning."
     }
   ],
   "auto_promotions": [
@@ -354,16 +367,25 @@
       "trigger_score": 1251,
       "trigger_source": "google_us_autocomplete",
       "live_offers_verified": 74
+    },
+    {
+      "slug": "h200-vs-b200-rental-rates",
+      "iso_week": "2026-W52",
+      "promoted_at_utc": "2026-12-21 05:37 UTC",
+      "trigger_query": "h200 vs b200 vs b300",
+      "trigger_score": 1251,
+      "trigger_source": "google_us_autocomplete",
+      "live_offers_verified": 20
     }
   ],
   "queries_by_slug": {
     "h100-rental-rates": [
-      "h100 vs a100 gpu",
       "h100 rental price",
+      "h100 vs a100 gpu",
+      "h100 rental price chart",
       "h100 vs h200 gpu",
       "h100 vs a100 vs v100",
-      "h100 vs h200 price",
-      "h100 vs h200 vs b200"
+      "h100 vs h200 price"
     ],
     "h200-rental-rates": [
       "h200 vs b200 vs b300",
@@ -425,19 +447,27 @@
       "rtx 6000 ada vs rtx 5090"
     ],
     "h100-vs-h200-rental-rates": [
+      "h100 rental price",
       "h200 vs b200 vs b300",
       "h100 vs a100 gpu",
-      "h100 rental price",
+      "h100 rental price chart",
       "h200 rental price",
-      "h100 vs h200 gpu",
-      "h200 vs b200 price"
+      "h100 vs h200 gpu"
     ],
     "h100-vs-a100-rental-rates": [
-      "h100 vs a100 gpu",
       "h100 rental price",
+      "h100 vs a100 gpu",
+      "h100 rental price chart",
       "a100 rental price",
       "h100 vs h200 gpu",
-      "h100 vs a100 vs v100",
+      "h100 vs a100 vs v100"
+    ],
+    "h200-vs-b200-rental-rates": [
+      "h200 vs b200 vs b300",
+      "h200 rental price",
+      "b200 gpu price",
+      "h100 vs h200 gpu",
+      "h200 vs b200 price",
       "h100 vs h200 price"
     ]
   }
