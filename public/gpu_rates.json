@@ -1,13 +1,13 @@
 {
   "site": "GPURentalRates.com",
-  "updated_at_utc": "2026-12-22 13:58 UTC",
-  "updated_epoch": 1797947882,
+  "updated_at_utc": "2026-12-22 23:04 UTC",
+  "updated_epoch": 1797980671,
   "stale_warning": false,
   "summary": {
     "total_offers": 175,
     "providers_tracked": 17,
     "gpu_models_tracked": 13,
-    "in_stock_offers": 32
+    "in_stock_offers": 37
   },
   "gpu_summaries": [
     {
@@ -16,7 +16,7 @@
       "vram_gb": 288,
       "arch": "Blackwell",
       "offers_count": 5,
-      "in_stock_count": 1,
+      "in_stock_count": 0,
       "lowest_per_gpu_usd": 9.0,
       "median_per_gpu_usd": 12.97,
       "reference_cloud_usd": 25.2,
@@ -64,7 +64,7 @@
       "vram_gb": 80,
       "arch": "Hopper",
       "offers_count": 28,
-      "in_stock_count": 3,
+      "in_stock_count": 6,
       "lowest_per_gpu_usd": 2.7,
       "median_per_gpu_usd": 3.13,
       "reference_cloud_usd": 8.8,
@@ -100,7 +100,7 @@
       "vram_gb": 40,
       "arch": "Ampere",
       "offers_count": 16,
-      "in_stock_count": 4,
+      "in_stock_count": 5,
       "lowest_per_gpu_usd": 1.36,
       "median_per_gpu_usd": 1.99,
       "reference_cloud_usd": 3.81,
@@ -112,7 +112,7 @@
       "vram_gb": 48,
       "arch": "Ada",
       "offers_count": 17,
-      "in_stock_count": 6,
+      "in_stock_count": 7,
       "lowest_per_gpu_usd": 0.69,
       "median_per_gpu_usd": 1.5,
       "reference_cloud_usd": 1.93,
@@ -136,7 +136,7 @@
       "vram_gb": 24,
       "arch": "Ada",
       "offers_count": 6,
-      "in_stock_count": 1,
+      "in_stock_count": 0,
       "lowest_per_gpu_usd": 0.49,
       "median_per_gpu_usd": 0.6,
       "reference_cloud_usd": 1.37,
@@ -160,7 +160,7 @@
       "vram_gb": 48,
       "arch": "Ampere",
       "offers_count": 33,
-      "in_stock_count": 4,
+      "in_stock_count": 6,
       "lowest_per_gpu_usd": 0.5,
       "median_per_gpu_usd": 0.57,
       "reference_cloud_usd": 1.4,
@@ -183,7 +183,7 @@
       "ram_gb": 2862,
       "node_price_hr_usd": 72.0,
       "price_per_gpu_hr_usd": 9.0,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
         "US, Los Angeles, CA"
       ],
@@ -889,7 +889,7 @@
       "ram_gb": 940,
       "node_price_hr_usd": 24.4,
       "price_per_gpu_hr_usd": 3.05,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
         "US, Houston, TX"
       ],
@@ -1125,7 +1125,7 @@
       "ram_gb": 240,
       "node_price_hr_usd": 3.3,
       "price_per_gpu_hr_usd": 3.3,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
         "PL, Warsaw",
         "FR, Paris"
@@ -1169,9 +1169,8 @@
       "ram_gb": 1800,
       "node_price_hr_usd": 31.92,
       "price_per_gpu_hr_usd": 3.99,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "IN, Mumbai",
         "US, Dallas, TX"
       ],
       "is_reference": false
@@ -1213,9 +1212,8 @@
       "ram_gb": 450,
       "node_price_hr_usd": 8.38,
       "price_per_gpu_hr_usd": 4.19,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, Atlanta, GA",
         "US, Austin, TX"
       ],
       "is_reference": false
@@ -1235,9 +1233,10 @@
       "ram_gb": 200,
       "node_price_hr_usd": 4.29,
       "price_per_gpu_hr_usd": 4.29,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
-        "US, Salt Lake City, UT"
+        "US, Salt Lake City, UT",
+        "IN, Mumbai"
       ],
       "is_reference": false
     },
@@ -1256,10 +1255,9 @@
       "ram_gb": 225,
       "node_price_hr_usd": 4.36,
       "price_per_gpu_hr_usd": 4.36,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, Dallas, TX",
-        "US, Austin, TX"
+        "US, Dallas, TX"
       ],
       "is_reference": false
     },
@@ -1343,7 +1341,7 @@
       "ram_gb": 268,
       "node_price_hr_usd": 5.99,
       "price_per_gpu_hr_usd": 5.99,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
         "US, New York, NY"
       ],
@@ -1469,7 +1467,7 @@
       "ram_gb": 1892,
       "node_price_hr_usd": 10.8,
       "price_per_gpu_hr_usd": 1.35,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
         "JP, Kagawa"
       ],
@@ -1554,7 +1552,7 @@
       "ram_gb": 120,
       "node_price_hr_usd": 1.4,
       "price_per_gpu_hr_usd": 1.4,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
         "CA, Montreal"
       ],
@@ -1619,10 +1617,9 @@
       "ram_gb": 64,
       "node_price_hr_usd": 1.4,
       "price_per_gpu_hr_usd": 1.4,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, Denver, CO",
-        "US, Wichita, KS"
+        "US, Kansas City, KS"
       ],
       "is_reference": false
     },
@@ -1665,8 +1662,8 @@
       "price_per_gpu_hr_usd": 1.43,
       "in_stock": true,
       "live_regions": [
-        "us-central-8",
         "US, Denver, CO",
+        "us-central-8",
         "US, Des Moines, IA"
       ],
       "is_reference": false
@@ -1876,8 +1873,9 @@
       "ram_gb": 960,
       "node_price_hr_usd": 16.0,
       "price_per_gpu_hr_usd": 2.0,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
+        "US, Sparks, NV",
         "US, Culpeper, VA"
       ],
       "is_reference": false
@@ -1939,7 +1937,7 @@
       "ram_gb": 960,
       "node_price_hr_usd": 18.4,
       "price_per_gpu_hr_usd": 2.3,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
         "US, Culpeper, VA"
       ],
@@ -1982,10 +1980,10 @@
       "ram_gb": 1800,
       "node_price_hr_usd": 22.32,
       "price_per_gpu_hr_usd": 2.79,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
-        "US, Chicago, IL",
-        "US, Dulles, VA"
+        "IN, Mumbai",
+        "US, Chicago, IL"
       ],
       "is_reference": false
     },
@@ -2004,10 +2002,10 @@
       "ram_gb": 1800,
       "node_price_hr_usd": 24.0,
       "price_per_gpu_hr_usd": 3.0,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
-        "US, Dulles, VA",
-        "US, Chicago, IL"
+        "AU, Sydney",
+        "US, Dulles, VA"
       ],
       "is_reference": false
     },
@@ -2092,10 +2090,9 @@
       "ram_gb": 90,
       "node_price_hr_usd": 3.28,
       "price_per_gpu_hr_usd": 3.28,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, New York, NY",
-        "NL, Amsterdam"
+        "US, New York, NY"
       ],
       "is_reference": false
     },
@@ -2349,8 +2346,7 @@
       "price_per_gpu_hr_usd": 1.99,
       "in_stock": true,
       "live_regions": [
-        "US, San Jose, Ca",
-        "US, Phoenix, AZ"
+        "US, San Jose, Ca"
       ],
       "is_reference": false
     },
@@ -2457,10 +2453,9 @@
       "ram_gb": 90,
       "node_price_hr_usd": 3.19,
       "price_per_gpu_hr_usd": 3.19,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, New York, NY",
-        "NL, Amsterdam"
+        "US, New York, NY"
       ],
       "is_reference": false
     },
@@ -2522,10 +2517,9 @@
       "ram_gb": 288,
       "node_price_hr_usd": 3.92,
       "price_per_gpu_hr_usd": 0.98,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, Kansas City, KS",
-        "US, Kansas City, MO"
+        "US, Kansas City, KS"
       ],
       "is_reference": false
     },
@@ -3016,7 +3010,7 @@
       "ram_gb": 438,
       "node_price_hr_usd": 5.52,
       "price_per_gpu_hr_usd": 0.69,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
         "US, Atlanta, GA"
       ],
@@ -3295,10 +3289,9 @@
       "ram_gb": 116,
       "node_price_hr_usd": 1.0,
       "price_per_gpu_hr_usd": 0.5,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "CA, Montreal",
-        "NO, Oslo"
+        "CA, Montreal"
       ],
       "is_reference": false
     },
@@ -3584,7 +3577,8 @@
       "in_stock": true,
       "live_regions": [
         "US, Des Moines, IA",
-        "US, Wichita, KS"
+        "US, Wichita, KS",
+        "US, Kansas City, KS"
       ],
       "is_reference": false
     },
@@ -3603,9 +3597,10 @@
       "ram_gb": 128,
       "node_price_hr_usd": 1.14,
       "price_per_gpu_hr_usd": 0.57,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
-        "US, Des Moines, IA"
+        "US, Wichita, KS",
+        "US, Kansas City, KS"
       ],
       "is_reference": false
     },
@@ -3624,9 +3619,10 @@
       "ram_gb": 256,
       "node_price_hr_usd": 2.28,
       "price_per_gpu_hr_usd": 0.57,
-      "in_stock": true,
+      "in_stock": false,
       "live_regions": [
-        "US, Des Moines, IA"
+        "US, Wichita, KS",
+        "US, Kansas City, KS"
       ],
       "is_reference": false
     },
@@ -3883,10 +3879,9 @@
       "ram_gb": 45,
       "node_price_hr_usd": 1.93,
       "price_per_gpu_hr_usd": 1.93,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, Santa Clara, CA",
-        "NL, Amsterdam"
+        "US, New York, NY"
       ],
       "is_reference": false
     },
@@ -3905,10 +3900,9 @@
       "ram_gb": 90,
       "node_price_hr_usd": 3.86,
       "price_per_gpu_hr_usd": 1.93,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, New York, NY",
-        "US, Santa Clara, CA"
+        "US, New York, NY"
       ],
       "is_reference": false
     },
@@ -3927,10 +3921,9 @@
       "ram_gb": 180,
       "node_price_hr_usd": 7.72,
       "price_per_gpu_hr_usd": 1.93,
-      "in_stock": false,
+      "in_stock": true,
       "live_regions": [
-        "US, New York, NY",
-        "US, Santa Clara, CA"
+        "US, New York, NY"
       ],
       "is_reference": false
     }
